@@ -1,0 +1,23 @@
+{
+  "name": "missing-lyric",
+  "version": "0.1.0",
+  "description": "Party game tebak lirik web untuk 2-16 pemain (Next.js + Supabase + YouTube)",
+  "private": true,
+  "engines": {
+    "node": ">=18.18"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "test": "node lib/score.test.mjs"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.45.0",
+    "html5-qrcode": "^2.3.8",
+    "next": "14.2.15",
+    "qrcode.react": "^4.0.1",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  }
+}

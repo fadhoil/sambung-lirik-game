@@ -1,0 +1,12 @@
+Tempel ke /admin, satu lagu per baris, banyak lagu sekali tempel (maks 60 baris):
+
+  <link youtube> <detik berhenti> <lirik lanjutan>
+
+Contoh (ganti ID1, ID2 dengan ID video nyata):
+  https://www.youtube.com/watch?v=ID1 1:05 lirik lanjutan lagu pertama
+  https://youtu.be/ID2 48 lirik lanjutan lagu kedua
+  https://youtu.be/ID3?t=75 lirik lanjutan lagu ketiga   (detik diambil dari link)
+
+Detik berhenti = waktu video saat dijeda TEPAT sebelum baris yang ditebak (1:05 atau 65).
+Game memutar klip 5-7 detik sebelum detik itu, berhenti, pemain menebak, lalu lagu dilanjutkan sebagai pembuktian.
+Baris yang gagal (link salah, tidak boleh di-embed, dst.) tetap di kotak beserta alasannya.
